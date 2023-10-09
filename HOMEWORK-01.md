@@ -15,7 +15,7 @@
 ![hw1-1](https://github.com/soyeonii01/soyeon/assets/144294278/9e693e60-5f32-4a08-9399-9868ad05b55a)
 
 
-![hw1-2](https://github.com/soyeonii01/soyeon/assets/144294278/ffc24bc3-523c-4413-8f13-efd8beb2e723)3
+![hw1-2](https://github.com/soyeonii01/soyeon/assets/144294278/ffc24bc3-523c-4413-8f13-efd8beb2e723)
 
 
 3. 필요한 자료인 공공시설 자료를 다운 받았습니다.
